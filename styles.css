@@ -209,3 +209,9 @@ a.frame:hover { transform: translateY(-3px); }
 }
 .kit .sub { display: inline-block; margin-top: 6px; color: var(--ink-2); }
 .wall-text a { text-decoration-color: var(--red); }
+.chart .b-base { fill: var(--ink-2); opacity: .45; }
+.chart .b-ours { fill: var(--red); }
+.chart .b-ref { fill: var(--ink); opacity: .8; }
+.chart .val-l { fill: var(--ink); font: 600 13px var(--sans); }
+.chart .axis-l, .chart .legend text { fill: var(--ink-2); font: 12px var(--sans); }
+a.frame { text-decoration: none; color: inherit; }

@@ -9,7 +9,6 @@ Portfolio of Mohammad Saim Khan, built as a gallery wall: each project hangs as 
 | `cv/cv.html` | the CV source (A4, one page), rendered to `assets/Mohammad-Saim-Khan-CV.pdf` |
 | `cv/og.html` | the social preview, rendered to `og.png` |
 | `scripts/render.mjs` | re-renders the CV PDF and preview with your local Chrome (`npm install && npm run render`) |
-| `scripts/loss_chart.py` | redraws Pocket-SQL's loss chart from its training log |
 
 **Run locally:** `npm run serve` then open http://localhost:4321.
 
