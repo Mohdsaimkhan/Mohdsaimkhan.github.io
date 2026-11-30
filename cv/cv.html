@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohammad Saim Khan · CV</title>
+<style>
+@font-face { font-family: "Newsreader"; src: url(../assets/fonts/newsreader.woff2) format("woff2"); font-weight: 300 700; }
+@font-face { font-family: "Newsreader"; src: url(../assets/fonts/newsreader-italic.woff2) format("woff2"); font-weight: 300 700; font-style: italic; }
+@font-face { font-family: "Schibsted Grotesk"; src: url(../assets/fonts/schibsted.woff2) format("woff2"); font-weight: 400 700; }
+@page { size: A4; margin: 0; }
+:root { --ink: #151513; --ink-2: #5b5952; --rule: #d8d5cc; --red: #d2281d; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: 210mm; height: 297mm; padding: 13mm 16mm 12mm; font: 400 9pt/1.42 "Schibsted Grotesk", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em { font-family: "Newsreader", serif; font-style: italic; }
+a { color: inherit; text-decoration: none; }
+header { display: grid; grid-template-columns: 1fr auto; align-items: end; padding-bottom: 5mm; border-bottom: 1.2pt solid var(--ink); }
+h1 { margin: 0; font: 400 27pt/1 "Newsreader", serif; letter-spacing: -.02em; }
+h1 .dot { display: inline-block; width: 9pt; height: 9pt; border-radius: 50%; background: var(--red); margin-left: 4pt; vertical-align: 3pt; }
+.role { margin: 2.5mm 0 0; font-size: 10pt; color: var(--ink-2); }
+.contact { text-align: right; font-size: 8.6pt; line-height: 1.6; color: var(--ink-2); }
+.contact b { color: var(--ink); font-weight: 600; }
+.profile { margin: 5mm 0 0; font: 400 11.6pt/1.4 "Newsreader", serif; max-width: 165mm; }
+h2 { margin: 5mm 0 2.2mm; padding-bottom: 1.5mm; border-bottom: .6pt solid var(--rule); font-size: 7.5pt; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-2); }
+.item { display: grid; grid-template-columns: 27mm 1fr; gap: 4mm; margin-bottom: 2.2mm; }
+.when { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.item h3 { margin: 0; font-size: 9.4pt; font-weight: 600; }
+.item h3 em { font-size: 11pt; font-weight: 400; }
+.item h3 span { font-weight: 400; color: var(--ink-2); }
+.item p { margin: .8mm 0 0; }
+.item ul { margin: .8mm 0 0; padding-left: 3.6mm; }
+.item li { margin-bottom: .5mm; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
+dl { margin: 0; display: grid; grid-template-columns: 22mm 1fr; gap: 1.1mm 3mm; }
+dt { color: var(--ink-2); }
+dd { margin: 0; }
+footer { position: absolute; left: 16mm; right: 16mm; bottom: 10mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--ink-2); border-top: .6pt solid var(--rule); padding-top: 2mm; }
+body { position: relative; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Mohammad Saim Khan<span class="dot"></span></h1>
+    <p class="role">Machine learning engineer · Belfort, France</p>
+  </div>
+  <div class="contact">
+    <b>mohdsaimkhan239@gmail.com</b><br>
+    saimness.github.io · github.com/saimness
+  </div>
+</header>
+
+<p class="profile">Machine learning engineer with an embedded-systems background. I make models fit on small hardware (GPUs in a lab, a laptop, a browser tab) and judge them by numbers I can reproduce.</p>
+
+<h2>Experience</h2>
+<div class="item"><span class="when">2025 – present</span><div>
+  <h3>Study engineer <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+  <p>AI acceleration for digital holography, continuing the research I started as an intern. The aim is to estimate an object’s depth (Z-distance) from a single hologram, replacing a dual-camera setup.</p>
+  <ul>
+    <li>Reviewed existing depth-estimation methods and implemented real-time inference algorithms on GPU.</li>
+    <li>Ran the experimental validation and wrote the technical reports.</li>
+  </ul>
+</div></div>
+<div class="item"><span class="when">2025</span><div>
+  <h3>Research intern <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+</div></div>
+
+<h2>Selected projects · 2026 · saimness.github.io</h2>
+<div class="item"><span class="when">Murmur</span><div>
+  <h3><em>Private meeting notes in the browser</em> <span>· Whisper (transformers.js), Llama 3.2 3B (WebLLM), WebGPU, React, TypeScript</span></h3>
+  <p>Transcribes, summarises and answers questions about a meeting entirely on the user’s GPU; about 13× faster than real time on an M2. A network ledger shows the page makes zero uploads.</p>
+</div></div>
+<div class="item"><span class="when">Repo X-Ray</span><div>
+  <h3><em>Understand a codebase in minutes</em> <span>· Next.js 15, TypeScript, static import analysis, Gemini API</span></h3>
+  <p>Maps any GitHub repository’s architecture from its imports in about 5 s, then explains it with an LLM, using a model-fallback chain that keeps it working on the free tier.</p>
+</div></div>
+<div class="item"><span class="when">Pocket-SQL</span><div>
+  <h3><em>A 1.7B text-to-SQL model fine-tuned on a laptop</em> <span>· Qwen3, QLoRA with MLX, SQLite, llama.cpp</span></h3>
+  <p>Fine-tuned on Spider and a custom 19-season IPL cricket database built from ball-by-ball data; evaluated by execution accuracy on a hand-written, held-out test set.</p>
+</div></div>
+
+<h2>Education</h2>
+<div class="item"><span class="when">2023 – 2025</span><div>
+  <h3>MSc Embedded Systems (IoT) <span>· Université Marie et Louis Pasteur (formerly UBFC), Montbéliard</span></h3>
+  <p>Machine and deep learning, statistical learning, CUDA and parallel computing, distributed programming, cloud, IoT security. ISITE-BFC international master’s scholarship. Projects: federated learning in a V2V ad hoc network; Raspberry Pi agricultural monitoring; a game on aperiodic tiles.</p>
+</div></div>
+<div class="item"><span class="when">2018 – 2021</span><div>
+  <h3>Bachelor of Computer Applications <span>· Aligarh Muslim University, India</span></h3>
+  <p>Projects: WhatsApp chat analyser, movie recommender, e-learning platform. Publication: “AMU Intracirculating Hub”, IJSART.</p>
+</div></div>
+
+<div class="cols">
+  <div>
+    <h2>Skills</h2>
+    <dl>
+      <dt>Machine learning</dt><dd>PyTorch, TensorFlow, MLX, LoRA/QLoRA, evaluation design, CUDA</dd>
+      <dt>LLM systems</dt><dd>WebLLM, transformers.js, llama.cpp, Ollama, LLM APIs</dd>
+      <dt>Software</dt><dd>Python, C, TypeScript, React, Next.js, FastAPI, SQL</dd>
+      <dt>Infrastructure</dt><dd>Docker, Git, Kubernetes, AWS, Azure</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>Other</h2>
+    <dl>
+      <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
+      <dt>Talk</dt><dd>Recent Advances in Management &amp; Technology (3rd Int. Conf.), Invertis University</dd>
+      <dt>Interests</dt><dd>Hiking, cooking, badminton</dd>
+    </dl>
+  </div>
+</div>
+
+<footer><span>Mohammad Saim Khan · CV</span><span>Updated November 2026</span></footer>
+</body>
+</html>

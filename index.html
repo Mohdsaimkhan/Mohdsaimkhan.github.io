@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Saim Khan, ML engineer</title>
+<meta name="description" content="Mohammad Saim Khan, ML engineer in Belfort, France. I fit useful AI onto small machines and measure whether it works: on-device meeting notes, a codebase explainer, a 1.7B text-to-SQL model fine-tuned on a MacBook.">
+<link rel="canonical" href="https://saimness.github.io/">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#191917" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohammad Saim Khan, ML engineer">
+<meta property="og:description" content="Useful AI on small machines, measured. Three working projects, a CV and how to reach me.">
+<meta property="og:url" content="https://saimness.github.io/">
+<meta property="og:image" content="https://saimness.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('lights');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mohammad Saim Khan","jobTitle":"Machine learning engineer","worksFor":{"@type":"Organization","name":"FEMTO-ST Institute"},"address":{"@type":"PostalAddress","addressLocality":"Belfort","addressCountry":"FR"},"email":"mailto:mohdsaimkhan239@gmail.com","url":"https://saimness.github.io/","sameAs":["https://github.com/saimness"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université Marie et Louis Pasteur"},{"@type":"CollegeOrUniversity","name":"Aligarh Muslim University"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Mohammad Saim Khan, back to top"><span class="dot" aria-hidden="true"></span>M. S. Khan</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#earlier">Earlier</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="aside">
+    <span class="clock" aria-label="Local time in Belfort">Belfort <time id="clock">--:--</time></span>
+    <button class="lights" id="lights" type="button" aria-pressed="false" title="Switch the gallery lights">Lights <span aria-hidden="true">◐</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="kicker">Mohammad Saim Khan · Machine learning engineer · Belfort, France</p>
+    <h1 id="hero-title">I fit useful AI onto <em>small machines</em>, then measure whether it actually works.</h1>
+    <div class="wall-text">
+      <p>I’m a study engineer at the FEMTO-ST institute, where I make neural networks fast enough to read depth from a single digital hologram on a GPU. I came to machine learning through embedded systems, so I care about memory budgets, latency and numbers I can reproduce.</p>
+      <p>The three pieces below were built this year. Each one runs on a laptop or a free tier, and each one says plainly what it can’t do.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Open to ML and AI engineering roles: France, the EU or remote.</p>
+    </div>
+  </section>
+
+  <section class="room" id="work" aria-labelledby="work-title">
+    <div class="room-head">
+      <span class="room-no">Room 1</span>
+      <h2 id="work-title">Selected work, 2026</h2>
+      <span class="room-note">Three exhibits · click a frame to open the project</span>
+    </div>
+
+    <!-- 01 Murmur -->
+    <article class="exhibit ex-1" aria-labelledby="murmur">
+      <a class="frame big" href="https://saimness.github.io/murmur/">
+        <img src="assets/img/murmur-home.webp" width="1400" height="984" alt="Murmur's start screen, styled like a field recorder: an LCD waveform panel and big Record, Call, File, Demo and Setup keys." loading="lazy">
+      </a>
+      <a class="frame detail" href="https://saimness.github.io/murmur/">
+        <img src="assets/img/murmur-notes.webp" width="1400" height="1670" alt="Notes Murmur produced for a two-minute meeting: summary, action items with owners and dates, decisions and open questions." loading="lazy">
+      </a>
+      <div class="label">
+        <span class="no">No. 01</span>
+        <h3 id="murmur"><em>Murmur</em>, 2026</h3>
+        <dl>
+          <dt>Medium</dt><dd>Whisper via transformers.js, Llama 3.2 3B via WebLLM, WebGPU, React, TypeScript</dd>
+          <dt>Dimensions</dt><dd>0 bytes uploaded · transcribes ~13× faster than real time on an M2</dd>
+        </dl>
+        <p>Meeting notes that never leave the laptop. Record a call and get a transcript, the decisions, the action items with owners, and a way to question the meeting. Both models run on the GPU inside the browser tab. A built-in network ledger lists every request the page makes, so you can check that nothing is uploaded.</p>
+        <p class="links"><a href="https://saimness.github.io/murmur/">Open it</a><a href="https://github.com/saimness/murmur">Source</a></p>
+      </div>
+    </article>
+
+    <!-- 02 Repo X-Ray -->
+    <article class="exhibit ex-2" aria-labelledby="xray">
+      <div class="label">
+        <span class="no">No. 02</span>
+        <h3 id="xray"><em>Repo X-Ray</em>, 2026</h3>
+        <dl>
+          <dt>Medium</dt><dd>Next.js 15, TypeScript, static import analysis, dagre, Gemini (free tier) with model fallback</dd>
+          <dt>Dimensions</dt><dd>~5 s to map a repository · ~2 s per answer · €0 to run</dd>
+        </dl>
+        <p>Paste a GitHub URL and get an architecture map of the modules and what imports what, a suggested reading order, and a chat grounded in the actual source. The structure comes from static analysis; the language model only names and explains it, so the map stays correct when the model is vague. On free-tier errors or timeouts it falls back through a chain of models.</p>
+        <p class="links"><a href="https://github.com/saimness/repo-xray">Source</a></p>
+      </div>
+      <a class="frame big" href="https://github.com/saimness/repo-xray">
+        <img src="assets/img/xray-map.webp" width="1400" height="1036" alt="Repo X-Ray's architecture map of the bat repository: named module boxes on a grid, connected by import arrows." loading="lazy">
+      </a>
+      <a class="frame detail" href="https://github.com/saimness/repo-xray">
+        <img src="assets/img/xray-home.webp" width="1400" height="923" alt="Repo X-Ray's home page, laid out like a radiograph spec sheet with example repositories." loading="lazy">
+      </a>
+    </article>
+
+    <!-- 03 Pocket-SQL -->
+    <article class="exhibit ex-3" aria-labelledby="pocketsql">
+      <div class="frame big wip">
+        <div class="tape" aria-hidden="true">Installation in progress</div>
+        <figure class="chart">
+          <!-- loss:start -->
+          <svg viewBox="0 0 560 300" role="img" aria-labelledby="loss-t loss-d"><title id="loss-t">Pocket-SQL training loss</title><desc id="loss-d">Validation loss fell from 3.45 at step 1 to 0.158 at step 750; training loss at step 880 was 0.122. Training runs to step 2000.</desc><g class="grid axis"><line x1="44" x2="544" y1="228.7" y2="228.7"/><text x="36" y="232.7" text-anchor="end">0.1</text><line x1="44" x2="544" y1="169.5" y2="169.5"/><text x="36" y="173.5" text-anchor="end">0.3</text><line x1="44" x2="544" y1="104.7" y2="104.7"/><text x="36" y="108.7" text-anchor="end">1</text><line x1="44" x2="544" y1="45.5" y2="45.5"/><text x="36" y="49.5" text-anchor="end">3</text><text x="44.0" y="288" text-anchor="middle">0</text><text x="169.0" y="288" text-anchor="middle">500</text><text x="294.0" y="288" text-anchor="middle">1000</text><text x="419.0" y="288" text-anchor="middle">1500</text><text x="544.0" y="288" text-anchor="middle">2000</text></g><rect x="264.0" y="18" width="280.0" height="248" fill="currentColor" opacity=".04"/><text class="ann-2" x="404.0" y="34" text-anchor="middle">still training</text><path class="train" d="M49.0,34.0 L54.0,111.3 L59.0,137.0 L64.0,156.6 L69.0,164.9 L74.0,160.0 L79.0,164.7 L84.0,174.2 L89.0,184.1 L94.0,191.1 L99.0,167.9 L104.0,167.7 L109.0,180.9 L114.0,186.2 L119.0,186.0 L124.0,192.7 L129.0,180.9 L134.0,189.8 L139.0,179.3 L144.0,190.8 L149.0,204.4 L154.0,190.8 L159.0,201.7 L164.0,201.7 L169.0,202.7 L174.0,205.1 L179.0,206.5 L184.0,191.3 L189.0,197.6 L194.0,194.1 L199.0,197.0 L204.0,209.4 L209.0,206.5 L214.0,207.2 L219.0,232.0 L224.0,205.8 L229.0,210.9 L234.0,215.0 L239.0,212.5 L244.0,205.4 L249.0,233.2 L254.0,220.2 L259.0,211.3 L264.0,218.0"/><path class="val" d="M44.2,37.9 L106.5,176.8 L169.0,200.1 L231.5,204.0"/><circle class="val-pt" cx="44.2" cy="37.9" r="3.5"/><circle class="val-pt" cx="106.5" cy="176.8" r="3.5"/><circle class="val-pt" cx="169.0" cy="200.1" r="3.5"/><circle class="val-pt" cx="231.5" cy="204.0" r="3.5"/><text class="ann" x="239.5" y="194.0">validation 0.158</text><text class="ann-2" x="59.0" y="38.0">training</text></svg>
+          <!-- loss:end -->
+          <figcaption>Loss (log scale) against training step while fine-tuning on an M2 MacBook, drawn straight from the training log.</figcaption>
+        </figure>
+      </div>
+      <div class="label">
+        <span class="no">No. 03 · on the bench</span>
+        <h3 id="pocketsql"><em>Pocket-SQL</em>, 2026</h3>
+        <dl>
+          <dt>Medium</dt><dd>Qwen3-1.7B, QLoRA with MLX, SQLite, llama.cpp, Gradio</dd>
+          <dt>Dimensions</dt><dd>16 GB of RAM · 1,243 IPL matches · 79 hand-written test questions</dd>
+        </dl>
+        <p>A 1.7-billion-parameter model fine-tuned on a laptop to turn questions into SQL. It is trained on the Spider benchmark plus a database I built from 19 seasons of IPL ball-by-ball data. It is scored by running its SQL and comparing the rows, not by eyeballing text, and half the test questions are types it never saw in training.</p>
+        <p class="note">Training is running now. Results go up here when evaluation finishes, whatever they are.</p>
+        <p class="links"><a href="https://github.com/saimness/pocket-sql">Source</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section class="room" id="earlier" aria-labelledby="earlier-title">
+    <div class="room-head">
+      <span class="room-no">Room 2</span>
+      <h2 id="earlier-title">Earlier work</h2>
+      <span class="room-note">From research and coursework · not shown in full</span>
+    </div>
+    <table class="checklist">
+      <thead><tr><th scope="col">Year</th><th scope="col">Title</th><th scope="col">Context</th><th scope="col">Medium</th></tr></thead>
+      <tbody>
+        <tr><td>2025–</td><td><em>Depth from a single hologram</em></td><td>FEMTO-ST, research</td><td>Deep learning and real-time GPU inference to estimate an object’s Z-distance from one holographic image, replacing a two-camera setup</td></tr>
+        <tr><td>2023–25</td><td><em>Clustering and federated learning in a V2V ad hoc network</em></td><td>MSc project</td><td>Federated learning, vehicle-to-vehicle networking, Python</td></tr>
+        <tr><td>2023–25</td><td><em>Dynamic agricultural monitoring</em></td><td>MSc project</td><td>Raspberry Pi, sensors, IoT</td></tr>
+        <tr><td>2023–25</td><td><em>A game on aperiodic tiles</em></td><td>MSc project</td><td>Aperiodic tilings, game logic</td></tr>
+        <tr><td>2018–21</td><td><em>AMU Intracirculating Hub</em></td><td>BCA, published in IJSART</td><td>Web platform for a university community</td></tr>
+        <tr><td>2018–21</td><td><em>WhatsApp chat analyser</em>, <em>movie recommender</em>, <em>e-learning platform</em></td><td>BCA projects</td><td>Python, pandas, collaborative filtering, web development</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="room" id="cv" aria-labelledby="cv-title">
+    <div class="room-head">
+      <span class="room-no">Room 3</span>
+      <h2 id="cv-title">Curriculum</h2>
+      <a class="download" href="assets/Mohammad-Saim-Khan-CV.pdf" download>Download CV <span>PDF · 1 page</span></a>
+    </div>
+
+    <div class="cv-grid">
+      <div class="cv-block">
+        <h3>Experience</h3>
+        <ol class="timeline">
+          <li><span class="when">2025 – now</span><div><strong>Study engineer</strong>, FEMTO-ST Institute (DISC), Belfort<p>Continuing my internship research: accelerating AI that estimates an object’s depth from a single digital hologram, with real-time inference on GPU, experimental validation and technical reporting.</p></div></li>
+          <li><span class="when">2025</span><div><strong>Research intern</strong>, AI acceleration for digital holography, FEMTO-ST Institute (DISC), Belfort</div></li>
+        </ol>
+      </div>
+      <div class="cv-block">
+        <h3>Education</h3>
+        <ol class="timeline">
+          <li><span class="when">2023 – 2025</span><div><strong>MSc Embedded Systems (IoT)</strong>, Université Marie et Louis Pasteur (formerly UBFC), Montbéliard<p>Machine and deep learning, statistical learning, CUDA and parallel computing, distributed programming, cloud, IoT security. ISITE-BFC international master’s scholarship.</p></div></li>
+          <li><span class="when">2018 – 2021</span><div><strong>Bachelor of Computer Applications</strong>, Aligarh Muslim University, India</div></li>
+        </ol>
+      </div>
+      <div class="cv-block">
+        <h3>Toolkit</h3>
+        <dl class="kit">
+          <dt>Machine learning</dt><dd>PyTorch, TensorFlow, MLX, LoRA/QLoRA fine-tuning, evaluation design, CUDA</dd>
+          <dt>LLM systems</dt><dd>WebGPU (WebLLM, transformers.js), llama.cpp, Ollama, Gemini and OpenAI-compatible APIs</dd>
+          <dt>Software</dt><dd>Python, C, TypeScript, React, Next.js, FastAPI, SQL</dd>
+          <dt>Infrastructure</dt><dd>Docker, Git, Kubernetes, AWS, Azure</dd>
+          <dt>Embedded / IoT</dt><dd>Raspberry Pi, IoT networking and security</dd>
+        </dl>
+      </div>
+      <div class="cv-block">
+        <h3>Also</h3>
+        <dl class="kit">
+          <dt>Publication</dt><dd>“AMU Intracirculating Hub”, IJSART</dd>
+          <dt>Talk</dt><dd>3rd International Conference on Recent Advances in Management and Technology, Invertis University, Bareilly</dd>
+          <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="room contact" id="contact" aria-labelledby="contact-title">
+    <div class="room-head">
+      <span class="room-no">Exit</span>
+      <h2 id="contact-title">Get in touch</h2>
+    </div>
+    <p class="lede">The quickest way to reach me is email. I reply within a day or two.</p>
+    <p class="email"><a href="mailto:mohdsaimkhan239@gmail.com">mohdsaimkhan239@gmail.com</a> <button type="button" class="copy" id="copy" data-email="mohdsaimkhan239@gmail.com">Copy</button></p>
+    <ul class="elsewhere">
+      <li><a href="https://github.com/saimness">GitHub <span>@saimness</span></a></li>
+      <!-- LinkedIn: add your profile URL and uncomment
+      <li><a href="https://www.linkedin.com/in/YOUR-HANDLE/">LinkedIn <span>/in/YOUR-HANDLE</span></a></li> -->
+      <li><a href="assets/Mohammad-Saim-Khan-CV.pdf" download>CV <span>PDF</span></a></li>
+      <li><span class="plain">Belfort, France <span>Central European Time</span></span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>Colophon: set in Newsreader and Schibsted Grotesk. Written by hand in HTML and CSS, with no framework, trackers or cookies.</p>
+  <p>© <span id="year">2026</span> Mohammad Saim Khan · Updated November 2026</p>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
