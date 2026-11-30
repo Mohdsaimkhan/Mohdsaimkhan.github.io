@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://saimness.github.io/sitemap.xml
+Sitemap: https://mohdsaimkhan.github.io/sitemap.xml

@@ -31,9 +31,10 @@ h2 { margin: 5mm 0 2.2mm; padding-bottom: 1.5mm; border-bottom: .6pt solid var(-
 .item ul { margin: .8mm 0 0; padding-left: 3.6mm; }
 .item li { margin-bottom: .5mm; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
-dl { margin: 0; display: grid; grid-template-columns: 22mm 1fr; gap: 1.1mm 3mm; }
+dl { margin: 0; display: grid; grid-template-columns: 25mm 1fr; gap: 1.1mm 3mm; }
 dt { color: var(--ink-2); }
 dd { margin: 0; }
+dl.wide { grid-template-columns: 27mm 1fr; gap: 1.1mm 4mm; }
 footer { position: absolute; left: 16mm; right: 16mm; bottom: 10mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--ink-2); border-top: .6pt solid var(--rule); padding-top: 2mm; }
 body { position: relative; }
 </style>
@@ -46,7 +47,8 @@ body { position: relative; }
   </div>
   <div class="contact">
     <b>mohdsaimkhan239@gmail.com</b><br>
-    saimness.github.io · github.com/saimness
+    mohdsaimkhan.github.io · github.com/Mohdsaimkhan<br>
+    linkedin.com/in/mohammad-saim-khan-21998a194
   </div>
 </header>
 
@@ -54,18 +56,19 @@ body { position: relative; }
 
 <h2>Experience</h2>
 <div class="item"><span class="when">2025 – present</span><div>
-  <h3>Study engineer <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
-  <p>AI acceleration for digital holography, continuing the research I started as an intern. The aim is to estimate an object’s depth (Z-distance) from a single hologram, replacing a dual-camera setup.</p>
-  <ul>
-    <li>Reviewed existing depth-estimation methods and implemented real-time inference algorithms on GPU.</li>
-    <li>Ran the experimental validation and wrote the technical reports.</li>
-  </ul>
-</div></div>
-<div class="item"><span class="when">2025</span><div>
-  <h3>Research intern <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+  <h3>Study engineer, previously research intern <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+  <p>AI acceleration for digital holography: estimating an object’s depth (Z-distance) from a single hologram instead of a dual-camera setup. Reviewed existing methods, implemented real-time GPU inference, ran the experimental validation and published the results at IEEE.</p>
 </div></div>
 
-<h2>Selected projects · 2026 · saimness.github.io</h2>
+<h2>Publications</h2>
+<div class="item"><span class="when">IEEE</span><div>
+  <h3><em><a href="https://ieeexplore.ieee.org/document/11631208">On the Effectiveness of Physics-Informed Fourier Neural Operators for Holographic Phase Retrieval</a></em> <span>· ieeexplore.ieee.org/document/11631208</span></h3>
+</div></div>
+<div class="item"><span class="when">IJSART</span><div>
+  <h3><em>AMU Intracirculating Hub</em> <span>· IJSART (BCA project)</span></h3>
+</div></div>
+
+<h2>Selected projects · 2026 · mohdsaimkhan.github.io</h2>
 <div class="item"><span class="when">Murmur</span><div>
   <h3><em>Private meeting notes in the browser</em> <span>· Whisper (transformers.js), Llama 3.2 3B (WebLLM), WebGPU, React, TypeScript</span></h3>
   <p>Transcribes, summarises and answers questions about a meeting entirely on the user’s GPU; about 13× faster than real time on an M2. A network ledger shows the page makes zero uploads.</p>
@@ -86,28 +89,17 @@ body { position: relative; }
 </div></div>
 <div class="item"><span class="when">2018 – 2021</span><div>
   <h3>Bachelor of Computer Applications <span>· Aligarh Muslim University, India</span></h3>
-  <p>Projects: WhatsApp chat analyser, movie recommender, e-learning platform. Publication: “AMU Intracirculating Hub”, IJSART.</p>
+  <p>Projects: WhatsApp chat analyser, movie recommender, e-learning platform.</p>
 </div></div>
 
-<div class="cols">
-  <div>
-    <h2>Skills</h2>
-    <dl>
-      <dt>Machine learning</dt><dd>PyTorch, TensorFlow, MLX, LoRA/QLoRA, evaluation design, CUDA</dd>
-      <dt>LLM systems</dt><dd>WebLLM, transformers.js, llama.cpp, Ollama, LLM APIs</dd>
-      <dt>Software</dt><dd>Python, C, TypeScript, React, Next.js, FastAPI, SQL</dd>
-      <dt>Infrastructure</dt><dd>Docker, Git, Kubernetes, AWS, Azure</dd>
-    </dl>
-  </div>
-  <div>
-    <h2>Other</h2>
-    <dl>
-      <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
-      <dt>Talk</dt><dd>Recent Advances in Management &amp; Technology (3rd Int. Conf.), Invertis University</dd>
-      <dt>Interests</dt><dd>Hiking, cooking, badminton</dd>
-    </dl>
-  </div>
-</div>
+<h2>Skills and languages</h2>
+<dl class="wide">
+  <dt>Machine learning</dt><dd>PyTorch, TensorFlow, MLX, LoRA/QLoRA fine-tuning, evaluation design, CUDA</dd>
+  <dt>LLM systems</dt><dd>WebLLM, transformers.js, llama.cpp, Ollama, Gemini and OpenAI-compatible APIs</dd>
+  <dt>Software</dt><dd>Python, C, TypeScript, React, Next.js, FastAPI, SQL · Docker, Git, Kubernetes, AWS, Azure</dd>
+  <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
+  <dt>Talk</dt><dd>3rd International Conference on Recent Advances in Management and Technology, Invertis University</dd>
+</dl>
 
 <footer><span>Mohammad Saim Khan · CV</span><span>Updated November 2026</span></footer>
 </body>

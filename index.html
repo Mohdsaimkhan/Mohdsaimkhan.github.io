@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammad Saim Khan, ML engineer</title>
 <meta name="description" content="Mohammad Saim Khan, ML engineer in Belfort, France. I fit useful AI onto small machines and measure whether it works: on-device meeting notes, a codebase explainer, a 1.7B text-to-SQL model fine-tuned on a MacBook.">
-<link rel="canonical" href="https://saimness.github.io/">
+<link rel="canonical" href="https://mohdsaimkhan.github.io/">
 <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#191917" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohammad Saim Khan, ML engineer">
 <meta property="og:description" content="Useful AI on small machines, measured. Three working projects, a CV and how to reach me.">
-<meta property="og:url" content="https://saimness.github.io/">
-<meta property="og:image" content="https://saimness.github.io/og.png">
+<meta property="og:url" content="https://mohdsaimkhan.github.io/">
+<meta property="og:image" content="https://mohdsaimkhan.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="styles.css">
 <script>try{var t=localStorage.getItem('lights');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Mohammad Saim Khan","jobTitle":"Machine learning engineer","worksFor":{"@type":"Organization","name":"FEMTO-ST Institute"},"address":{"@type":"PostalAddress","addressLocality":"Belfort","addressCountry":"FR"},"email":"mailto:mohdsaimkhan239@gmail.com","url":"https://saimness.github.io/","sameAs":["https://github.com/saimness"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université Marie et Louis Pasteur"},{"@type":"CollegeOrUniversity","name":"Aligarh Muslim University"}]}
+{"@context":"https://schema.org","@type":"Person","name":"Mohammad Saim Khan","jobTitle":"Machine learning engineer","worksFor":{"@type":"Organization","name":"FEMTO-ST Institute"},"address":{"@type":"PostalAddress","addressLocality":"Belfort","addressCountry":"FR"},"email":"mailto:mohdsaimkhan239@gmail.com","url":"https://mohdsaimkhan.github.io/","sameAs":["https://github.com/Mohdsaimkhan","https://www.linkedin.com/in/mohammad-saim-khan-21998a194/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Université Marie et Louis Pasteur"},{"@type":"CollegeOrUniversity","name":"Aligarh Muslim University"}]}
 </script>
 </head>
 <body>
@@ -45,7 +45,7 @@
     <p class="kicker">Mohammad Saim Khan · Machine learning engineer · Belfort, France</p>
     <h1 id="hero-title">I fit useful AI onto <em>small machines</em>, then measure whether it actually works.</h1>
     <div class="wall-text">
-      <p>I’m a study engineer at the FEMTO-ST institute, where I make neural networks fast enough to read depth from a single digital hologram on a GPU. I came to machine learning through embedded systems, so I care about memory budgets, latency and numbers I can reproduce.</p>
+      <p>I’m a study engineer at the FEMTO-ST institute, where I make neural networks fast enough to read depth from a single digital hologram on a GPU. That research is published at IEEE: <a href="https://ieeexplore.ieee.org/document/11631208">physics-informed Fourier neural operators for holographic phase retrieval</a>. I came to machine learning through embedded systems, so I care about memory budgets, latency and numbers I can reproduce.</p>
       <p>The three pieces below were built this year. Each one runs on a laptop or a free tier, and each one says plainly what it can’t do.</p>
       <p class="status"><span class="dot" aria-hidden="true"></span> Open to ML and AI engineering roles: France, the EU or remote.</p>
     </div>
@@ -60,10 +60,10 @@
 
     <!-- 01 Murmur -->
     <article class="exhibit ex-1" aria-labelledby="murmur">
-      <a class="frame big" href="https://saimness.github.io/murmur/">
+      <a class="frame big" href="https://mohdsaimkhan.github.io/murmur/">
         <img src="assets/img/murmur-home.webp" width="1400" height="984" alt="Murmur's start screen, styled like a field recorder: an LCD waveform panel and big Record, Call, File, Demo and Setup keys." loading="lazy">
       </a>
-      <a class="frame detail" href="https://saimness.github.io/murmur/">
+      <a class="frame detail" href="https://mohdsaimkhan.github.io/murmur/">
         <img src="assets/img/murmur-notes.webp" width="1400" height="1670" alt="Notes Murmur produced for a two-minute meeting: summary, action items with owners and dates, decisions and open questions." loading="lazy">
       </a>
       <div class="label">
@@ -74,7 +74,7 @@
           <dt>Dimensions</dt><dd>0 bytes uploaded · transcribes ~13× faster than real time on an M2</dd>
         </dl>
         <p>Meeting notes that never leave the laptop. Record a call and get a transcript, the decisions, the action items with owners, and a way to question the meeting. Both models run on the GPU inside the browser tab. A built-in network ledger lists every request the page makes, so you can check that nothing is uploaded.</p>
-        <p class="links"><a href="https://saimness.github.io/murmur/">Open it</a><a href="https://github.com/saimness/murmur">Source</a></p>
+        <p class="links"><a href="https://mohdsaimkhan.github.io/murmur/">Open it</a><a href="https://github.com/Mohdsaimkhan/murmur">Source</a></p>
       </div>
     </article>
 
@@ -88,12 +88,12 @@
           <dt>Dimensions</dt><dd>~5 s to map a repository · ~2 s per answer · €0 to run</dd>
         </dl>
         <p>Paste a GitHub URL and get an architecture map of the modules and what imports what, a suggested reading order, and a chat grounded in the actual source. The structure comes from static analysis; the language model only names and explains it, so the map stays correct when the model is vague. On free-tier errors or timeouts it falls back through a chain of models.</p>
-        <p class="links"><a href="https://github.com/saimness/repo-xray">Source</a></p>
+        <p class="links"><a href="https://github.com/Mohdsaimkhan/repo-xray">Source</a></p>
       </div>
-      <a class="frame big" href="https://github.com/saimness/repo-xray">
+      <a class="frame big" href="https://github.com/Mohdsaimkhan/repo-xray">
         <img src="assets/img/xray-map.webp" width="1400" height="1036" alt="Repo X-Ray's architecture map of the bat repository: named module boxes on a grid, connected by import arrows." loading="lazy">
       </a>
-      <a class="frame detail" href="https://github.com/saimness/repo-xray">
+      <a class="frame detail" href="https://github.com/Mohdsaimkhan/repo-xray">
         <img src="assets/img/xray-home.webp" width="1400" height="923" alt="Repo X-Ray's home page, laid out like a radiograph spec sheet with example repositories." loading="lazy">
       </a>
     </article>
@@ -118,7 +118,7 @@
         </dl>
         <p>A 1.7-billion-parameter model fine-tuned on a laptop to turn questions into SQL. It is trained on the Spider benchmark plus a database I built from 19 seasons of IPL ball-by-ball data. It is scored by running its SQL and comparing the rows, not by eyeballing text, and half the test questions are types it never saw in training.</p>
         <p class="note">Training is running now. Results go up here when evaluation finishes, whatever they are.</p>
-        <p class="links"><a href="https://github.com/saimness/pocket-sql">Source</a></p>
+        <p class="links"><a href="https://github.com/Mohdsaimkhan/pocket-sql">Source</a></p>
       </div>
     </article>
   </section>
@@ -132,7 +132,7 @@
     <table class="checklist">
       <thead><tr><th scope="col">Year</th><th scope="col">Title</th><th scope="col">Context</th><th scope="col">Medium</th></tr></thead>
       <tbody>
-        <tr><td>2025–</td><td><em>Depth from a single hologram</em></td><td>FEMTO-ST, research</td><td>Deep learning and real-time GPU inference to estimate an object’s Z-distance from one holographic image, replacing a two-camera setup</td></tr>
+        <tr><td>2025–</td><td><em>Depth from a single hologram</em></td><td>FEMTO-ST, research · <a href="https://ieeexplore.ieee.org/document/11631208">IEEE paper</a></td><td>Deep learning and real-time GPU inference to estimate an object’s Z-distance from one holographic image, replacing a two-camera setup</td></tr>
         <tr><td>2023–25</td><td><em>Clustering and federated learning in a V2V ad hoc network</em></td><td>MSc project</td><td>Federated learning, vehicle-to-vehicle networking, Python</td></tr>
         <tr><td>2023–25</td><td><em>Dynamic agricultural monitoring</em></td><td>MSc project</td><td>Raspberry Pi, sensors, IoT</td></tr>
         <tr><td>2023–25</td><td><em>A game on aperiodic tiles</em></td><td>MSc project</td><td>Aperiodic tilings, game logic</td></tr>
@@ -177,7 +177,7 @@
       <div class="cv-block">
         <h3>Also</h3>
         <dl class="kit">
-          <dt>Publication</dt><dd>“AMU Intracirculating Hub”, IJSART</dd>
+          <dt>Publications</dt><dd><a href="https://ieeexplore.ieee.org/document/11631208">“On the Effectiveness of Physics-Informed Fourier Neural Operators for Holographic Phase Retrieval”</a>, IEEE Xplore<br><span class="sub">“AMU Intracirculating Hub”, IJSART</span></dd>
           <dt>Talk</dt><dd>3rd International Conference on Recent Advances in Management and Technology, Invertis University, Bareilly</dd>
           <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
         </dl>
@@ -193,11 +193,10 @@
     <p class="lede">The quickest way to reach me is email. I reply within a day or two.</p>
     <p class="email"><a href="mailto:mohdsaimkhan239@gmail.com">mohdsaimkhan239@gmail.com</a> <button type="button" class="copy" id="copy" data-email="mohdsaimkhan239@gmail.com">Copy</button></p>
     <ul class="elsewhere">
-      <li><a href="https://github.com/saimness">GitHub <span>@saimness</span></a></li>
-      <!-- LinkedIn: add your profile URL and uncomment
-      <li><a href="https://www.linkedin.com/in/YOUR-HANDLE/">LinkedIn <span>/in/YOUR-HANDLE</span></a></li> -->
+      <li><a href="https://github.com/Mohdsaimkhan">GitHub <span>@Mohdsaimkhan</span></a></li>
+      <li><a href="https://www.linkedin.com/in/mohammad-saim-khan-21998a194/">LinkedIn <span>/in/mohammad-saim-khan</span></a></li>
       <li><a href="assets/Mohammad-Saim-Khan-CV.pdf" download>CV <span>PDF</span></a></li>
-      <li><span class="plain">Belfort, France <span>Central European Time</span></span></li>
+      <li><span class="plain">Belfort, France <span>CET</span></span></li>
     </ul>
   </section>
 </main>

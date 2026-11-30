@@ -11,7 +11,7 @@ const page = await browser.newPage();
 
 await page.goto(pathToFileURL(path.join(root, 'cv/cv.html')).href, { waitUntil: 'networkidle0' });
 await page.evaluateHandle('document.fonts.ready');
-const overflow = await page.evaluate(() => document.body.scrollHeight > document.body.clientHeight + 1);
+const overflow = await page.evaluate(() => Math.max(...[...document.body.children].filter(e => e.tagName !== 'FOOTER').map(e => e.getBoundingClientRect().bottom)) > document.querySelector('footer').getBoundingClientRect().top - 4 || document.documentElement.scrollHeight > 1123 + 1);
 if (overflow) console.warn('warning: the CV is longer than one A4 page');
 await page.pdf({ path: path.join(root, 'assets/Mohammad-Saim-Khan-CV.pdf'), format: 'A4', printBackground: true, preferCSSPageSize: true });
 

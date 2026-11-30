@@ -207,3 +207,5 @@ a.frame:hover { transform: translateY(-3px); }
   .checklist td { border: 0; padding: 2px 0; }
   .tape { right: -70px; top: 18px; }
 }
+.kit .sub { display: inline-block; margin-top: 6px; color: var(--ink-2); }
+.wall-text a { text-decoration-color: var(--red); }

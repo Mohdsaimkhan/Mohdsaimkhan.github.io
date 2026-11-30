@@ -1,4 +1,4 @@
-# saimness.github.io
+# mohdsaimkhan.github.io
 
 Portfolio of Mohammad Saim Khan, built as a gallery wall: each project hangs as a framed screenshot beside a museum-style label
 (medium = stack, dimensions = measured numbers). Plain HTML, CSS and about 30 lines of JS, with no framework, trackers or cookies.
@@ -15,5 +15,5 @@ Portfolio of Mohammad Saim Khan, built as a gallery wall: each project hangs as 
 
 **Update the CV:** edit `cv/cv.html`, then `npm run render`. The website text lives in `index.html`.
 
-**Deploy (GitHub Pages, free):** create a public repository named exactly `saimness.github.io`, push this folder to `main`,
-then Settings → Pages → Deploy from branch → `main` / root. The site appears at https://saimness.github.io.
+**Deploy (GitHub Pages, free):** create a public repository named exactly `mohdsaimkhan.github.io`, push this folder to `main`,
+then Settings → Pages → Deploy from branch → `main` / root. The site appears at https://mohdsaimkhan.github.io.
