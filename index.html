@@ -100,7 +100,7 @@
 
     <!-- 03 Pocket-SQL -->
     <article class="exhibit ex-3" aria-labelledby="pocketsql">
-      <a class="frame big" href="https://github.com/Mohdsaimkhan/pocket-sql">
+      <a class="frame big" href="https://huggingface.co/spaces/saimness/pocket-sql">
         <figure class="chart">
           <svg viewBox="0 0 560 290" role="img" aria-labelledby="res-t res-d"><title id="res-t">Pocket-SQL execution accuracy</title><desc id="res-d">On the same 200 Spider questions: base 42%, Pocket-SQL 55%, 7B reference 73%. On the 79-question IPL test: base 5.1%, Pocket-SQL 45.6%, 7B reference 31.6%.</desc><g class="legend"><rect class="b-base" x="40" y="8" width="10" height="10" rx="2"/><text x="56" y="17">Qwen3-1.7B, no fine-tune</text><rect class="b-ours" x="222" y="8" width="10" height="10" rx="2"/><text x="238" y="17">Pocket-SQL (1.7B)</text><rect class="b-ref" x="366" y="8" width="10" height="10" rx="2"/><text x="382" y="17">Qwen2.5-Coder-7B</text></g><g class="grid axis"><line x1="40" x2="544" y1="250" y2="250"/></g><rect class="b-base" x="60" y="166.0" width="46" height="84.0" rx="2"/><text class="val-l" x="83" y="158.0" text-anchor="middle">42%</text><rect class="b-ours" x="118" y="140.0" width="46" height="110.0" rx="2"/><text class="val-l" x="141" y="132.0" text-anchor="middle">55%</text><rect class="b-ref" x="176" y="104.0" width="46" height="146.0" rx="2"/><text class="val-l" x="199" y="96.0" text-anchor="middle">73%</text><text class="axis-l" x="141" y="276" text-anchor="middle">Spider dev · same 200 questions</text><rect class="b-base" x="320" y="239.8" width="46" height="10.2" rx="2"/><text class="val-l" x="343" y="231.8" text-anchor="middle">5.1%</text><rect class="b-ours" x="378" y="158.8" width="46" height="91.2" rx="2"/><text class="val-l" x="401" y="150.8" text-anchor="middle">45.6%</text><rect class="b-ref" x="436" y="186.8" width="46" height="63.2" rx="2"/><text class="val-l" x="459" y="178.8" text-anchor="middle">31.6%</text><text class="axis-l" x="401" y="276" text-anchor="middle">IPL test · 79 questions</text></svg>
           <figcaption>Execution accuracy: the share of questions whose SQL returns exactly the right rows. On all 1,034 Spider dev questions, fine-tuning takes it from 47.0% to 57.9%.</figcaption>
@@ -115,7 +115,7 @@
         </dl>
         <p>A 1.7-billion-parameter model fine-tuned on a MacBook Air to turn questions into SQL. It is trained on the Spider benchmark plus a database I built from 19 seasons of IPL ball-by-ball data, and it is scored by running its SQL and comparing the rows. On the cricket test it beats a coding model four times its size.</p>
         <p class="note">Where it falls short: on kinds of question it never trained on, it is right only about one time in five.</p>
-        <p class="links"><a href="https://github.com/Mohdsaimkhan/pocket-sql">Source</a></p>
+        <p class="links"><a href="https://huggingface.co/spaces/saimness/pocket-sql">Try it in your browser</a><a href="https://huggingface.co/saimness/pocket-sql-qwen3-1.7b-GGUF">Model</a><a href="https://github.com/Mohdsaimkhan/pocket-sql">Source</a></p>
       </div>
     </article>
   </section>
