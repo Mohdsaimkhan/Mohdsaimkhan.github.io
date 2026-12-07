@@ -1,7 +1,8 @@
 # mohdsaimkhan.github.io
 
-Portfolio of Mohammad Saim Khan, built as a gallery wall: each project hangs as a framed screenshot beside a museum-style label
-(medium = stack, dimensions = measured numbers). Plain HTML, CSS and about 30 lines of JS, with no framework, trackers or cookies.
+Portfolio of Mohammad Saim Khan: three live AI projects, services for freelance clients, a CV and contact details.
+Each project can be read in plain English or technically (the "Explain it" switch). Plain HTML, CSS and JavaScript with no framework or build step;
+type is Atkinson Hyperlegible Next (body) and Bricolage Grotesque (headings and figures), self-hosted.
 
 | File | What it is |
 |---|---|

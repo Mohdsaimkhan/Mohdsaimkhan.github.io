@@ -3,24 +3,25 @@
 <head>
 <meta charset="utf-8">
 <style>
-@font-face { font-family: "Newsreader"; src: url(../assets/fonts/newsreader.woff2) format("woff2"); font-weight: 300 700; }
-@font-face { font-family: "Newsreader"; src: url(../assets/fonts/newsreader-italic.woff2) format("woff2"); font-weight: 300 700; font-style: italic; }
-@font-face { font-family: "Schibsted Grotesk"; src: url(../assets/fonts/schibsted.woff2) format("woff2"); font-weight: 400 700; }
+@font-face { font-family: "Atkinson"; src: url(../assets/fonts/atkinson.woff2) format("woff2"); font-weight: 200 800; }
+@font-face { font-family: "Bricolage"; src: url(../assets/fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; }
 html, body { margin: 0; }
-body { width: 1200px; height: 630px; box-sizing: border-box; padding: 64px 72px; background: #f7f6f2; color: #151513; font-family: "Schibsted Grotesk", sans-serif; display: flex; flex-direction: column; justify-content: space-between; }
-.top { display: flex; justify-content: space-between; font-size: 22px; color: #5b5952; }
-.top b { color: #151513; font-weight: 600; display: flex; align-items: center; gap: 12px; }
-.dot { width: 16px; height: 16px; border-radius: 50%; background: #d2281d; display: inline-block; }
-h1 { margin: 0; font: 400 76px/1.02 "Newsreader", serif; letter-spacing: -.02em; max-width: 1000px; }
-h1 em { color: #d2281d; }
-.bottom { display: flex; gap: 40px; font-size: 22px; border-top: 2px solid #151513; padding-top: 22px; }
-.bottom span { color: #5b5952; }
-.bottom em { font-family: "Newsreader", serif; font-size: 28px; color: #151513; }
+body { width: 1200px; height: 630px; box-sizing: border-box; padding: 64px 76px; background: #f6f4ef; color: #15171c; font-family: "Atkinson", sans-serif; display: flex; flex-direction: column; justify-content: space-between; }
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 24px; }
+.who { display: flex; align-items: center; gap: 16px; font-weight: 700; }
+.mk { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: #15171c; color: #f6f4ef; font: 800 20px/1 "Bricolage"; }
+.status { display: flex; align-items: center; gap: 12px; font-size: 21px; color: #3b3f49; background: #fff; border: 1px solid #e1ddd3; border-radius: 999px; padding: 10px 20px; }
+.status i { width: 12px; height: 12px; border-radius: 50%; background: #1d8a55; }
+h1 { margin: 0; font: 750 88px/1.02 "Bricolage", sans-serif; letter-spacing: -.035em; max-width: 1000px; }
+mark { background: linear-gradient(transparent 12%, #ffe36b 12%, #ffe36b 88%, transparent 88%); color: inherit; padding: 0 .08em; white-space: nowrap; }
+.bottom { display: flex; gap: 14px; font-size: 22px; color: #3b3f49; }
+.bottom span { border: 1.5px solid #e1ddd3; border-radius: 999px; padding: 10px 20px; background: #fff; }
+.bottom b { color: #15171c; }
 </style>
 </head>
 <body>
-  <div class="top"><b><span class="dot"></span>Mohammad Saim Khan</b><span>ML engineer · Belfort, France</span></div>
-  <h1>I fit useful AI onto <em>small machines</em>, then measure whether it actually works.</h1>
-  <div class="bottom"><span>No. 01 <em>Murmur</em></span><span>No. 02 <em>Repo X-Ray</em></span><span>No. 03 <em>Pocket-SQL</em></span></div>
+  <div class="top"><span class="who"><span class="mk">SK</span>Mohammad Saim Khan · AI engineer</span><span class="status"><i></i>Available for work</span></div>
+  <h1>I build AI tools that are <mark>cheap to run</mark> and <mark>easy to trust</mark>.</h1>
+  <div class="bottom"><span><b>Murmur</b> · private meeting notes</span><span><b>Repo X-Ray</b> · code maps</span><span><b>Pocket-SQL</b> · text-to-SQL</span></div>
 </body>
 </html>
