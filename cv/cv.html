@@ -12,7 +12,7 @@
 :root { --ink: #151513; --ink-2: #5b5952; --rule: #d8d5cc; --red: #2b45d6; --mark: #ffe36b; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { width: 210mm; height: 297mm; padding: 13mm 16mm 12mm; font: 400 8.8pt/1.42 "Figures", "Atkinson", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { width: 210mm; height: 297mm; padding: 13mm 16mm 12mm; font: 400 8.6pt/1.38 "Figures", "Atkinson", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 em { font-style: italic; }
 a { color: inherit; text-decoration: none; }
 header { display: grid; grid-template-columns: 1fr auto; align-items: end; padding-bottom: 5mm; border-bottom: 1.2pt solid var(--ink); }
@@ -21,8 +21,8 @@ h1 .dot { display: inline-block; width: 9pt; height: 9pt; border-radius: 50%; ba
 .role { margin: 2.5mm 0 0; font-size: 10pt; color: var(--ink-2); }
 .contact { text-align: right; font-size: 8.6pt; line-height: 1.6; color: var(--ink-2); }
 .contact b { color: var(--ink); font-weight: 600; }
-.profile { margin: 5mm 0 0; font-size: 10.4pt; line-height: 1.45; max-width: 170mm; }
-h2 { margin: 5mm 0 2.2mm; padding-bottom: 1.5mm; border-bottom: .6pt solid var(--rule); font-size: 7.4pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+.profile { margin: 4.2mm 0 0; font-size: 10.4pt; line-height: 1.45; max-width: 170mm; }
+h2 { margin: 4.2mm 0 2mm; padding-bottom: 1.5mm; border-bottom: .6pt solid var(--rule); font-size: 7.4pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
 .item { display: grid; grid-template-columns: 27mm 1fr; gap: 4mm; margin-bottom: 2.2mm; }
 .when { color: var(--ink-2); font-variant-numeric: tabular-nums; }
 .item h3 { margin: 0; font-size: 9.2pt; font-weight: 700; }
@@ -57,16 +57,17 @@ body { position: relative; }
 
 <h2>Experience</h2>
 <div class="item"><span class="when">2025 – present</span><div>
-  <h3>Study engineer, previously research intern <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
-  <p>AI acceleration for digital holography: estimating an object’s depth (Z-distance) from a single hologram instead of a dual-camera setup. Reviewed existing methods, implemented real-time GPU inference, ran the experimental validation and published the results at IEEE.</p>
+  <h3>Study engineer <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+  <ul>
+    <li>Built an agentic RAG system that lets engineers query a confidential systems-engineering knowledge graph (GraphQL) in plain English, using open LLMs (Qwen, 0.8B–27B) running locally on a GPU cluster.</li>
+    <li>Designed an automatic tool generator that turns any GraphQL schema into tested retrieval tools for the model. It raised accuracy from 52–61% (model writing queries itself) to about 85%, and kept working when the database changed or was replaced.</li>
+    <li>Fine-tuned five model sizes with LoRA/QLoRA on self-generated, automatically graded tool-use data: +38 points for a 4B model. Measured accuracy, latency and energy per answer (Wh) on a SLURM/vLLM cluster.</li>
+    <li>Ran every comparison as a pre-registered, paired experiment (McNemar tests, held-out sets, a second knowledge graph), and caught test-set contamination and silent evaluation failures along the way.</li>
+  </ul>
 </div></div>
-
-<h2>Publications</h2>
-<div class="item"><span class="when">IEEE</span><div>
-  <h3><em><a href="https://ieeexplore.ieee.org/document/11631208">On the Effectiveness of Physics-Informed Fourier Neural Operators for Holographic Phase Retrieval</a></em> <span>· ieeexplore.ieee.org/document/11631208</span></h3>
-</div></div>
-<div class="item"><span class="when">IJSART</span><div>
-  <h3><em>AMU Intracirculating Hub</em> <span>· IJSART (BCA project)</span></h3>
+<div class="item"><span class="when">2025</span><div>
+  <h3>Research intern <span>· FEMTO-ST Institute (DISC), Belfort</span></h3>
+  <p>AI acceleration for digital holography: estimating an object’s depth (Z-distance) from a single hologram instead of a dual-camera setup. Implemented real-time GPU inference and ran the experimental validation. Published at IEEE: <a href="https://ieeexplore.ieee.org/document/11631208"><em>On the Effectiveness of Physics-Informed Fourier Neural Operators for Holographic Phase Retrieval</em></a>.</p>
 </div></div>
 
 <h2>Selected projects · 2026 · mohdsaimkhan.github.io</h2>
@@ -86,17 +87,17 @@ body { position: relative; }
 <h2>Education</h2>
 <div class="item"><span class="when">2023 – 2025</span><div>
   <h3>MSc Embedded Systems (IoT) <span>· Université Marie et Louis Pasteur (formerly UBFC), Montbéliard</span></h3>
-  <p>Machine and deep learning, statistical learning, CUDA and parallel computing, distributed programming, cloud, IoT security. ISITE-BFC international master’s scholarship. Projects: federated learning in a V2V ad hoc network; Raspberry Pi agricultural monitoring; a game on aperiodic tiles.</p>
+  <p>Machine and deep learning, CUDA and parallel computing, distributed programming, cloud, IoT security. ISITE-BFC international scholarship. Projects: federated learning across vehicles; Raspberry Pi farm monitoring.</p>
 </div></div>
 <div class="item"><span class="when">2018 – 2021</span><div>
   <h3>Bachelor of Computer Applications <span>· Aligarh Muslim University, India</span></h3>
-  <p>Projects: WhatsApp chat analyser, movie recommender, e-learning platform.</p>
+  <p>Projects: AMU Intracirculating Hub (published in IJSART), WhatsApp chat analyser, movie recommender, e-learning platform.</p>
 </div></div>
 
 <h2>Skills and languages</h2>
 <dl class="wide">
   <dt>Machine learning</dt><dd>PyTorch, TensorFlow, MLX, LoRA/QLoRA fine-tuning, evaluation design, CUDA</dd>
-  <dt>LLM systems</dt><dd>WebLLM, transformers.js, llama.cpp, Ollama, Gemini and OpenAI-compatible APIs</dd>
+  <dt>LLM systems</dt><dd>Agentic RAG and tool calling, vLLM, SLURM, GraphQL, WebLLM, transformers.js, llama.cpp, Ollama, Gemini and OpenAI-compatible APIs</dd>
   <dt>Software</dt><dd>Python, C, TypeScript, React, Next.js, FastAPI, SQL · Docker, Git, Kubernetes, AWS, Azure</dd>
   <dt>Languages</dt><dd>English (fluent), Hindi and Urdu (native), French (learning)</dd>
   <dt>Talk</dt><dd>3rd International Conference on Recent Advances in Management and Technology, Invertis University</dd>

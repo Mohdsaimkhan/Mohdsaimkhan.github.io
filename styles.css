@@ -234,6 +234,8 @@ mark {
 .tl li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
 .tl .when { font-size: .9375rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: .1em; }
 .tl strong { font-weight: 700; }
+.tl .pts { list-style: disc; margin: 8px 0 0; padding-left: 1.1em; font-size: 1rem; color: var(--ink-2); line-height: 1.55; }
+.tl .pts li { display: list-item; padding: 0 0 6px; border: 0; }
 .tl p { margin: 6px 0 0; font-size: 1rem; color: var(--ink-2); line-height: 1.55; }
 @media (max-width: 520px) { .tl li { grid-template-columns: 1fr; gap: 2px; } }
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }

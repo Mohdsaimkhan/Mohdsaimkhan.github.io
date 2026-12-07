@@ -17,7 +17,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=54b5cbc9">
+<link rel="stylesheet" href="styles.css?v=ea7455bc">
 <script>
   try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t;
         var r = localStorage.getItem('read'); if (r) document.documentElement.dataset.read = r; } catch (e) {}
@@ -175,8 +175,8 @@
         <div>
           <p class="eyebrow">Research</p>
           <h3>Seeing depth in a single hologram</h3>
-          <p><span class="s">At FEMTO-ST, a research institute in Belfort, I build AI that works out how far away an object is from one holographic image, fast enough to run in real time. It replaces a setup that needed two cameras.</span>
-             <span class="t">At FEMTO-ST (DISC) I work on deep learning for digital holography: estimating an object’s Z-distance from a single hologram with real-time GPU inference, replacing a two-camera setup, including physics-informed Fourier neural operators for phase retrieval.</span></p>
+          <p><span class="s">During my research internship at FEMTO-ST, a research institute in Belfort, I built AI that works out how far away an object is from one holographic image, fast enough to run in real time. It replaced a setup that needed two cameras.</span>
+             <span class="t">During my research internship at FEMTO-ST (DISC) I worked on deep learning for digital holography: estimating an object’s Z-distance from a single hologram with real-time GPU inference, replacing a two-camera setup, including physics-informed Fourier neural operators for phase retrieval.</span></p>
           <p class="paper"><span class="paper-tag">IEEE</span><a href="https://ieeexplore.ieee.org/document/11631208">On the Effectiveness of Physics-Informed Fourier Neural Operators for Holographic Phase Retrieval</a></p>
         </div>
         <div class="earlier">
@@ -252,7 +252,7 @@
       <div class="about-intro">
         <p class="eyebrow">About</p>
         <h2 id="about-title">From embedded systems <mark>to AI</mark></h2>
-        <p>I started with computers and electronics, which is why I care about memory, speed and cost. Now I build machine learning systems, from research models for holography to small language models that run on a laptop.</p>
+        <p>I started with computers and electronics, which is why I care about memory, speed and cost. Now I build machine learning systems, from an AI assistant that answers questions over a company knowledge graph to small language models that run on a laptop.</p>
         <p>I like problems where the answer has to be <em>measured</em>, not guessed. Every project above comes with its numbers and its limits.</p>
         <a class="btn" href="assets/Mohammad-Saim-Khan-CV.pdf" download>Download my CV <span class="btn-sub">PDF · 1 page</span></a>
       </div>
@@ -261,8 +261,14 @@
         <div class="cv-block">
           <h3>Experience</h3>
           <ol class="tl">
-            <li><span class="when">2025 – now</span><div><strong>Study engineer</strong> · FEMTO-ST Institute, Belfort<p>AI for digital holography: real-time depth estimation on GPU, experiments and technical reports. Published at IEEE.</p></div></li>
-            <li><span class="when">2025</span><div><strong>Research intern</strong> · FEMTO-ST Institute, Belfort<p>AI acceleration for digital holography.</p></div></li>
+            <li><span class="when">2025 – now</span><div><strong>Study engineer</strong> · FEMTO-ST Institute, Belfort
+              <ul class="pts">
+                <li>Built an agentic RAG system that lets engineers query a confidential systems-engineering knowledge graph (GraphQL) in plain English, using open LLMs (Qwen, 0.8B–27B) running locally on a GPU cluster.</li>
+                <li>Designed an automatic tool generator that turns any GraphQL schema into tested retrieval tools for the model. It raised accuracy from 52–61% (model writing queries itself) to about 85%, and kept working when the database changed or was replaced.</li>
+                <li>Fine-tuned five model sizes with LoRA/QLoRA on self-generated, automatically graded tool-use data: +38 points for a 4B model. Measured accuracy, latency and energy per answer (Wh) on a SLURM/vLLM cluster.</li>
+                <li>Ran every comparison as a pre-registered, paired experiment (McNemar tests, held-out sets, a second knowledge graph), and caught test-set contamination and silent evaluation failures along the way.</li>
+              </ul></div></li>
+            <li><span class="when">2025</span><div><strong>Research intern</strong> · FEMTO-ST Institute, Belfort<p>AI for digital holography: estimating an object’s depth from a single hologram with real-time GPU inference, replacing a two-camera setup. Published at IEEE.</p></div></li>
           </ol>
         </div>
         <div class="cv-block">
@@ -275,7 +281,7 @@
         <div class="cv-block">
           <h3>Skills</h3>
           <ul class="chips">
-            <li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>MLX</li><li>LoRA / QLoRA</li><li>LLM APIs</li><li>RAG</li><li>WebGPU</li><li>llama.cpp</li><li>Ollama</li><li>CUDA</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>FastAPI</li><li>SQL</li><li>C</li><li>Docker</li><li>Git</li><li>AWS</li><li>Azure</li><li>Raspberry Pi</li>
+            <li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>MLX</li><li>LoRA / QLoRA</li><li>LLM APIs</li><li>Agentic RAG</li><li>vLLM</li><li>GraphQL</li><li>WebGPU</li><li>llama.cpp</li><li>Ollama</li><li>CUDA</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>FastAPI</li><li>SQL</li><li>C</li><li>Docker</li><li>Git</li><li>AWS</li><li>Azure</li><li>Raspberry Pi</li>
           </ul>
         </div>
         <div class="cv-block">
